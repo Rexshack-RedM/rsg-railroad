@@ -758,8 +758,6 @@ Config.TrainRobbery = {
     BoardSideOffset      = 1.2,
     EscapeTimeMs         = 15000,
     InitialMessageDelay  = 4000,
-    SpawnAheadDistance   = 80.0,
-    SpawnMultiplier      = 3.0,
     OutlawCount          = { min = 2, max = 4 },
     OutlawAccuracy       = 35,
     -- Model names checked against rdr3_discoveries peds_list.lua / weapons list:

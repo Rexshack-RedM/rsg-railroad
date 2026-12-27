@@ -495,10 +495,6 @@ function TriggerTrainRobbery(force)
     DebugPrint('[TrainRobbery] Starting pressure robbery — company: ' .. tostring(companyId) .. ', outlaws: ' .. count)
 
     CreateThread(function()
-        local trainSpeed      = GetEntitySpeed(ActiveTrain)
-        local notifyDelaySec  = cfg.InitialMessageDelay / 1000
-        local dynamicDistance = trainSpeed * notifyDelaySec * (cfg.SpawnMultiplier or 3.0)
-        local spawnAhead      = math.max(cfg.SpawnAheadDistance, dynamicDistance + 50)
 
         -- Spawn outlaws ALONGSIDE the train (30-60m to the side, staggered behind)
         -- so they are immediately within visual range and combat AI engages instantly.

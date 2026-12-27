@@ -1,6 +1,6 @@
 # rsg-railroad — Developer Docs
 
-Technical reference for server owners and developers. For a feature overview and install steps see [README.md](README.md). Version **3.3.1**.
+Technical reference for server owners and developers. For a feature overview and install steps see [README.md](README.md). Version **3.3.2**.
 
 ## Contents
 1. [Dependencies](#dependencies)
@@ -136,7 +136,7 @@ Config.WeatherSpeedCaps = {
 }
 ```
 
-`Config.TrainRobbery` keys: `Enabled`, `AmbientEnabled`, `AmbientCheckInterval`, `AmbientChance`, `AmbientFollowMs`, `AmbientMaxPlayerDist`, `PlayerChance`, `SafeZoneRadius`, `ManualStopRobRadius`, `TrainStopSpeed`, `RobberySlowSpeed`, `BoardTrain`, `BoardDistance`, `BoardSideOffset`, `EscapeTimeMs`, `InitialMessageDelay`, `SpawnAheadDistance`, `SpawnMultiplier`, `OutlawCount {min,max}`, `OutlawAccuracy`, `OutlawModels`, `HorseModels`, `OutlawWeapons`, `PressureDecayInterval`, `PressureDecayPerOutlaw`, `PressureAttackRadius`, `PressureRecoveryInterval`, `PressureRecoveryAmount`, `PressureRepairAmount`, `PressureRepairTime`, `RobberyTakePercent`, `RobberyTakeMin`, `RobberyTakeMax`, `CompanyCooldown`, `StartCooldown`, `MinSeconds`.
+`Config.TrainRobbery` keys: `Enabled`, `AmbientEnabled`, `AmbientCheckInterval`, `AmbientChance`, `AmbientFollowMs`, `AmbientMaxPlayerDist`, `PlayerChance`, `SafeZoneRadius`, `ManualStopRobRadius`, `TrainStopSpeed`, `RobberySlowSpeed`, `BoardTrain`, `BoardDistance`, `BoardSideOffset`, `EscapeTimeMs`, `InitialMessageDelay`, `OutlawCount {min,max}`, `OutlawAccuracy`, `OutlawModels`, `HorseModels`, `OutlawWeapons`, `PressureDecayInterval`, `PressureDecayPerOutlaw`, `PressureAttackRadius`, `PressureRecoveryInterval`, `PressureRecoveryAmount`, `PressureRepairAmount`, `PressureRepairTime`, `RobberyTakePercent`, `RobberyTakeMin`, `RobberyTakeMax`, `CompanyCooldown`, `StartCooldown`, `MinSeconds`.
 
 `Config.TrackSwitches` and `Config.TrackModels` are data only and not read by the scripts.
 
@@ -419,7 +419,7 @@ Support: https://rexshack.tebex.store
 
 ## Technical reference
 
-Generated from the source of **rsg-railroad 3.3.0**. Names, arguments and defaults below are read straight from the code.
+Generated from the source of **rsg-railroad 3.3.2**. Names, arguments and defaults below are read straight from the code.
 
 ### Dependencies
 
@@ -549,8 +549,6 @@ Config.AutoInstallDatabase = true -- false = import the SQL file yourself
 | `Config.BoardSideOffset` | `1.2` |  |
 | `Config.EscapeTimeMs` | `15000` |  |
 | `Config.InitialMessageDelay` | `4000` |  |
-| `Config.SpawnAheadDistance` | `80.0` |  |
-| `Config.SpawnMultiplier` | `3.0` |  |
 | `Config.OutlawCount` | `{ min = 2, max = 4 }` |  |
 | `Config.OutlawAccuracy` | `35` |  |
 | `Config.OutlawModels` | `{ 'g_m_m_unibanditos_01', 'g_m_m_uniduster_01', 'g_m_m_unicriminals_01` | Model names checked against rdr3_discoveries peds_list.lua / weapons list: |

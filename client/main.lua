@@ -178,10 +178,9 @@ function OpenStationHUD(station)
     local pendingApps = nil
     local supplies = nil
     local myEmployeeData = nil
-    local myMembership = nil
     local cashRegister = 0
 
-    myMembership = RSGCore.Functions.AwaitCallback('rsg-railroad:getMyCompanyMembership', nil, companyId)
+    local myMembership = RSGCore.Functions.AwaitCallback('rsg-railroad:getMyCompanyMembership', nil, companyId)
     local companyUpgrades = RSGCore.Functions.AwaitCallback('rsg-railroad:getCompanyUpgrades', nil, companyId) or {}
 
     if playerRole == 'owner' then

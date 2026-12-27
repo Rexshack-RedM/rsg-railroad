@@ -136,10 +136,7 @@ function trainChecker(train)
         local isTrainIsReal = GetTrainCarriage(train,trainTrailerNumber-1)
         if isTrainIsReal ~= 0 then
             if not Citizen.InvokeNative(0x9FA00E2FC134A9D0, train) then
-                local createdBlip = addBlipToTrain(-399496385, train, "Train")
-                if Config.Debug then
-                   
-                end
+                addBlipToTrain(-399496385, train, "Train")
             end
         end
     end

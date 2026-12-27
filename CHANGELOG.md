@@ -2,6 +2,12 @@
 
 All notable changes to rsg-railroad. Newest first.
 
+## 3.3.2
+
+### Removed
+- `SpawnAheadDistance` and `SpawnMultiplier` in `Config.TrainRobbery`: they were calculated but never used.
+- Unused variables in the client scripts.
+
 ## 3.3.1
 
 ### Fixed
